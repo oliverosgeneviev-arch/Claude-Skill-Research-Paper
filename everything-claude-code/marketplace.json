@@ -1,0 +1,8 @@
+{
+  "name": "everything-claude-code",
+  "version": "1.0.0",
+  "description": "Self-hosted marketplace config for /plugin marketplace add",
+  "plugins": [],
+  "skills": [],
+  "agents": []
+}
