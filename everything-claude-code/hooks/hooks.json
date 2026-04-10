@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PreToolUse": [],
+    "PostToolUse": [],
+    "Stop": [],
+    "SessionStart": []
+  },
+  "version": "1.0.0",
+  "description": "All hooks config for PreToolUse, PostToolUse, Stop, and SessionStart events"
+}

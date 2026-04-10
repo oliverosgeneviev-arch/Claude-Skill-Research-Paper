@@ -1,0 +1,12 @@
+{
+  "name": "everything-claude-code",
+  "version": "1.0.0",
+  "description": "Comprehensive Claude Code plugin with agents, skills, commands, rules, and hooks",
+  "components": {
+    "agents": "./agents",
+    "skills": "./skills",
+    "commands": "./commands",
+    "rules": "./rules",
+    "hooks": "./hooks"
+  }
+}
